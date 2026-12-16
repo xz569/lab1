@@ -1,5 +1,5 @@
 -- Таблица «Пути»
-CREATE TABLE IF NOT EXISTS puti(
+CREATE TABLE IF NOT EXISTS puti(https://github.com/xz569/lab1/blob/main/i#L14C3-L14C85
     depo_number        INT          NOT NULL,              -- номер депо
     track_number       INT          NOT NULL,              -- номер пути
     purpose            VARCHAR(100) NOT NULL,              -- назначение
@@ -11,7 +11,6 @@ CREATE TABLE IF NOT EXISTS puti(
 
 -- Таблица «Занятость путей»
 CREATE TABLE zanyatost_putey (
-    id                 BIGSERIAL    PRIMARY KEY,           -- суррогатный ключ записи
     depo_number        INT          NOT NULL,              -- номер депо
     track_number       INT          NOT NULL,              -- номер пути
     arrival_datetime   TIMESTAMP    NOT NULL,              -- дата и время заезда трамвая
