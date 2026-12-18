@@ -1,5 +1,4 @@
 -- Таблица «Пути»
-CREATE TABLE IF NOT EXISTS puti(https://github.com/xz569/lab1/blob/main/i#L14C3-L14C85
     depo_number        INT          NOT NULL,              -- номер депо
     track_number       INT          NOT NULL,              -- номер пути
     purpose            VARCHAR(100) NOT NULL,              -- назначение
