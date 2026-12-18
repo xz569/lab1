@@ -25,4 +25,5 @@ CREATE TABLE zanyatost_putey (
     CONSTRAINT check_times CHECK (
         departure_datetime IS NULL OR departure_datetime > arrival_datetime
     )
+PRIMARY KEY (depo_number, track_number,arrival_datetime) 
 );
