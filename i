@@ -1,4 +1,5 @@
--- Таблица «Пути»
+-- Таблица «Пути» 
+CREATE TABLE pyti (
     depo_number        INT          NOT NULL,              -- номер депо
     track_number       INT          NOT NULL,              -- номер пути
     purpose            VARCHAR(100) NOT NULL,              -- назначение
